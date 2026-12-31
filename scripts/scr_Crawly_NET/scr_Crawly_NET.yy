@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_Crawly_NET",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_Crawly_NET",
+  "parent":{
+    "name":"NET",
+    "path":"folders/Scripts/NET.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
